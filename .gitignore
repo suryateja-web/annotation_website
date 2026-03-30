@@ -1,0 +1,44 @@
+# Secrets and local runtime configuration
+/secrets/
+/data/label_studio/.env
+
+# Runtime logs and temporary outputs
+/logs/
+*.log
+*.out
+*.pid
+
+# Python virtual environments and caches
+/.venv/
+/venv/
+/env/
+/services/ml_backend/.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor and OS metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# SQLite transient files created at runtime
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3-journal
+
+# Generated Label Studio scratch areas
+/data/label_studio/export/
+/data/label_studio/test_data/
+
+# Large local dataset and archive files
+/data/annotation_artifacts/
+/data/label_studio/media/
+/data/label_studio/label_studio.sqlite3
+/data/label_studio/ls_import_yolo.json
+
+/services/ml_backend/history/

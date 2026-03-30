@@ -1,0 +1,7 @@
+label-studio-ml>=1.0.9
+numpy
+pillow
+pyyaml
+tflite-runtime
+redis
+rq
